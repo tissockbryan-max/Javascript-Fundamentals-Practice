@@ -1,0 +1,96 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    /* font-size: 2rem; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    /* border: 1px solid black; */
+    border-radius: 12px;
+    border: 1px solid hsl(214, 100%, 60%);
+    width: 300px;
+    /* height: 40%; */
+    padding: 30px;
+    box-shadow: 0px 0px 5px 0px hsl(214, 100%, 60%);
+}
+
+.enter {
+    display: block;
+    margin-bottom: 20px;
+
+}
+
+.enter p {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #888;
+}
+
+.enter input {
+    /* border: 1px solid black; */
+    border: 1px solid hsl(214, 100%, 60%);
+    box-shadow: 0px 0px 5px 0px hsl(214, 100%, 60%);
+    text-align: right;
+    width: 100%;
+    color: hsl(0, 0%, 30%);
+    margin-top: 9px;
+    font-size: 10rem;
+    height: 60px;
+    font-size: 1.1rem;
+    border-radius: 5px;
+}
+
+.results {
+    /* border: 1px solid red ; */
+    display: block;
+    /* flex-direction: column; */
+    align-items: center;
+    border-bottom: 1px solid #888;
+}
+
+.results p {
+    color: #888;
+    font-weight: 600;
+}
+
+.results div {
+    /* border: 1px solid green; */
+    width: 100%;
+    padding: 5px;
+    margin-top: 5px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+.btns {
+    /* border: 1px solid blue; */
+    margin-top: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.btns button {
+    padding: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    color: white;
+    border-radius: 20px;
+    background-color: hsl(214, 100%, 50%);
+    transition: background-color 0.4s;
+}
+
+.btns button:hover {
+    background-color: hsl(214, 100%, 70%);
+}
