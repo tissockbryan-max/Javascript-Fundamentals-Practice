@@ -1,0 +1,82 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Courier New';
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    border: 2px solid #888;
+    /* border-radius: 30px; */
+    width: 390px;
+    display: block;
+    padding: 35px;
+    transition: border-radius 0.5s;
+}
+.container:hover {
+    border-radius: 50px;
+}
+
+h3 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.container div {
+    border: 2px solid #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px;
+    margin-top: 12px;
+    margin-bottom: 20px;
+    transition: border-radius 0.5s;
+}
+
+.container div:hover {
+    border-radius: 30px;
+}
+
+.container div input {
+    width: 110px;
+    height: 40px;
+    text-align: center;
+    font-size: 1rem;
+    color: #333;
+}
+
+.container div input:focus {
+    border-radius: 12px;
+}
+
+p {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+#btn {
+    padding: 20px;
+    width: 100%;
+    font-size: 1.1rem;
+    font-family: 'Courier New';
+    font-weight: 700;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    background-color: red;
+    transition: background-color 0.5s;
+}
+
+#btn:hover {
+    background-color: hsl(0, 100%, 40%);
+}
