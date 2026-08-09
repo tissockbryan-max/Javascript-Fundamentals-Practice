@@ -1,9 +1,21 @@
+/**
+ * VARIABLES:
+ * input -> Takes user input
+ * text -> Displays a final result
+ * btn -> Calls function ageChecker() when clicked
+ * age -> Stores input value as a number
+ */
+
 const input = document.getElementById(`input`);
 const text = document.getElementById(`text`);
 const btn = document.getElementById(`btn`);
 let age;
 
 btn.onclick = function ageCheck() {
+    /**
+     * Function uses if-statements to check age categories
+     */
+    
     age = Number(input.value);
     if(age <= 0) {
         text.textContent = `Your are not alive 👼.`;

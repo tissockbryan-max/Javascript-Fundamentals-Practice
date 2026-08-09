@@ -1,8 +1,18 @@
+/**
+ * VARIABLES:
+ * courseName -> Carries course name
+ * mark1 -> Stores 1st semester mark
+ * mark2 -> Stores 2nd semester mark
+ * result -> Used to display a grade at the end
+ * btn -> function is called when clicked
+ */
 let courseName = document.getElementById('course-name');
 let mark1 = document.getElementById('mark1');
 let mark2 = document.getElementById('mark2');
 let result = document.getElementById('result');
 const btn = document.getElementById('btn');
+
+// Object: For a given course
 let course = {
     'name' : '',
     'creditValue' : 4,
@@ -15,11 +25,23 @@ let course = {
 
 
 btn.onclick = () => {
+    /**
+     * When btn is clicked:
+     *      course name stored in course.name
+     *      mark1 in course.semesterGrades
+     *      mark2 in course.semesterGrades
+     *      loop through course.semesterGrades to get total
+     *      average is gotten by diving by 2
+     *      uses if-statements to generate results
+     */
     course['name'] = courseName.value;
     course['semesterGrades'].push(Number(mark1.value));
     course['semesterGrades'].push(Number(mark2.value));
 
     let totalMark = (total = 0) => {
+        /**
+         * returns the total of 1st and 2nd sem marks
+         */
         for(let i = 0; i < course.semesterGrades.length; i++) {
             total += course.semesterGrades[i];
         }
@@ -39,20 +61,8 @@ btn.onclick = () => {
     }else {
         result.textContent = 'Grade: A, Exccelent ✅👍';
     }
-
-
-    console.log(totalMark() / 2)
-    console.log(course.name);
-    console.log(course.semesterGrades);
 }
 
 btn.addEventListener('click', () => {
     event.target.textContent = 'Checked ✅';
 })
-
-
-// while(i <= semester) {
-//     let grade = window.prompt(`ENTER SEMESTER ${i} MARK:`);
-//     course.semesterGrades.push(Number(grade));
-//     i++;
-// }
